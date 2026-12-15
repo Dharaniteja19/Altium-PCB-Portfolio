@@ -2,7 +2,9 @@
 
 **M.Dharani Teja** · Electronics and Communication Engineering · IIITDM Kurnool
 
-Three two-layer boards exploring voltage monitoring, linear regulation and analog waveform generation. Select a preview to inspect its routing.
+Three two-layer boards exploring voltage monitoring, linear regulation and analog waveform generation. Select a preview to inspect its routing or open the component placement drawing.
+
+[Download the interactive portfolio](https://github.com/Dharaniteja19/Altium-PCB-Portfolio/raw/refs/heads/main/index.html) and open it in a browser to switch layers and enlarge the boards.
 
 [Battery monitor](#battery-monitor) · [Adjustable DC supply](#adjustable-dc-supply) · [Triangle-wave generator](#triangle-wave-generator)
 
@@ -15,6 +17,8 @@ Four comparator channels and four LED indicators make battery voltage visible at
 | Front · copper and legend | Back · mirrored copper |
 |:---:|:---:|
 | [![Battery monitor front](battery-top.svg)](battery-top.svg) | [![Battery monitor back](battery-bot.svg)](battery-bot.svg) |
+
+[Component placement](battery-assembly.svg) · [Front](battery-top.svg) · [Back](battery-bot.svg)
 
 On the front, follow the indicator connections and the resistor network. Flip the board to see the copper pour and its clearances.
 
@@ -30,6 +34,8 @@ A single adjustable regulator with a feedback network, a protection diode and te
 |:---:|:---:|
 | [![Adjustable DC supply front](supply-top.svg)](supply-top.svg) | [![Adjustable DC supply back](supply-bot.svg)](supply-bot.svg) |
 
+[Component placement](supply-assembly.svg) · [Front](supply-top.svg) · [Back](supply-bot.svg)
+
 Compare the surface-mount pads on the front with the through-hole connections on the back. The four holes near the terminal blocks are unplated.
 
 Saved Altium design rule check (11-11-2026, DD-MM-YYYY) · **0 detected, 0 waived**.
@@ -44,6 +50,8 @@ An analog waveform generator using a switching stage and an integrator. The swit
 |:---:|:---:|
 | [![Triangle-wave generator front](triangle-top.svg)](triangle-top.svg) | [![Triangle-wave generator back](triangle-bot.svg)](triangle-bot.svg) |
 
+[Component placement](triangle-assembly.svg) · [Front](triangle-top.svg) · [Back](triangle-bot.svg)
+
 Look for the two eight-pin op-amp footprints. The return-side copper sits around the routed connections.
 
 Saved Altium design rule check (13-10-2026, DD-MM-YYYY) · **0 detected, 0 waived**.
@@ -52,4 +60,4 @@ Saved Altium design rule check (13-10-2026, DD-MM-YYYY) · **0 detected, 0 waive
 
 These illustrations use selected layers from Altium exports. Gold indicates pads. Drill locations appear dark. Board dimensions are approximate bounding boxes of the exported profiles. The drawings simplify outlines, pad shapes and layer colors.
 
-These are design studies. The saved rule checks do not establish electrical performance or manufacturing readiness. Native design files and manufacturing data are excluded.
+These are design studies. The saved rule checks do not establish electrical performance or manufacturing readiness. Original Altium projects and manufacturing data are kept separate from these previews.
