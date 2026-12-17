@@ -4,6 +4,8 @@
 
 Three two-layer boards exploring voltage monitoring, linear regulation and analog waveform generation. Select a preview to inspect its routing or open the component placement drawing.
 
+[Open the Altium project files, schematics and PCB layouts](https://github.com/Dharaniteja19/Altium-PCB-Designs)
+
 [Download the interactive portfolio](https://github.com/Dharaniteja19/Altium-PCB-Portfolio/raw/refs/heads/main/index.html) and open it in a browser to switch layers and enlarge the boards.
 
 [Battery monitor](#battery-monitor) · [Adjustable DC supply](#adjustable-dc-supply) · [Triangle-wave generator](#triangle-wave-generator)
